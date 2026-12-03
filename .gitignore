@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Secrets & local config
+.env
+
+# Local SQLite database (production uses Postgres)
+*.db
+app/database/*.db
+
+# OS
+.DS_Store
