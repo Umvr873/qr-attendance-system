@@ -39,7 +39,7 @@ Set `FLASK_DEBUG=1` in `.env` for the auto-reloading debug server.
 
 ```bash
 pip install -r requirements-dev.txt
-pytest
+python -m pytest
 ```
 
 Tests also run automatically on every push via GitHub Actions (`.github/workflows/ci.yml`).
